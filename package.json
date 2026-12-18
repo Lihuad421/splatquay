@@ -1,0 +1,16 @@
+{
+  "name": "splatquay",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "description": "A local spatial release desk for authored dynamic Gaussian splats, camera sweeps and geometry-level cuts.",
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test",
+    "audit": "node cli.js check"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
