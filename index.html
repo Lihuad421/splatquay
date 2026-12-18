@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0e1017" />
+    <meta
+      name="description"
+      content="霓港 SplatQuay · 旋转、标注、剔除动态三维高斯点，在 24 个视角与时刻上复查遮挡。全部在本地浏览器运行。"
+    />
+    <link rel="icon" href="./mark.svg" />
+    <link rel="preload" href="./harbor.svg" as="image" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>霓港 SplatQuay · 空间交付工作台</title>
+  </head>
+  <body>
+    <div id="app"><p class="boot">霓港 · 正在绘制夜航场景…</p></div>
+    <dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+    <input type="file" id="openFile" hidden accept=".ply,.sqd" />
+    <input type="file" id="checkPair" hidden accept=".sqd,.json" multiple />
+    <input type="file" id="planFile" hidden accept=".json" />
+    <div role="status" id="toast"></div>
+    <noscript>请在支持 JavaScript 与 Web Worker 的浏览器中打开。</noscript>
+    <script type="module" src="./studio.js"></script>
+  </body>
+</html>
